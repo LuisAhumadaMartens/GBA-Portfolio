@@ -16,7 +16,7 @@ void office_main()
 	memcpy(tile_mem[4], dot_tile, sizeof(dot_tile));
 	memcpy(pal_obj_mem, dot_palette, sizeof(dot_palette));
 
-	REG_DISPCNT = DCNT_MODE0 | DCNT_OBJ | DCNT_OBJ_1D;
+	REG_DISPCNT = DCNT_MODE0 | DCNT_OBJ | DCNT_OBJ_1D; 
 
 	OBJ_ATTR *dot_sprite = &oam_mem[0];
 	obj_set_attr(dot_sprite,
